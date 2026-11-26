@@ -1,0 +1,8 @@
+[build-system]
+requires = []
+build-backend = "flit_core.buildapi"
+
+[project]
+name = "WUYUE SP90A PDK documentation"
+authors = [{ name = "wushuang", email = "wushuang@latitudeda.com" }]
+dynamic = ["version", "description"]
