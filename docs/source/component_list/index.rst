@@ -4,6 +4,7 @@ Component library
 .. toctree::
    :hidden:
 
+   bb_absorb
    bb_crossing
    bb_dc
    bb_doped_heater
@@ -12,6 +13,7 @@ Component library
    bb_gc
    bb_mmi
    bb_mpd
+   bb_mrm
    bb_mzm_gsgsg
    bb_pnps
    bb_transition

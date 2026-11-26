@@ -3,7 +3,7 @@ PDK structure
 
 Process Design Kit (PDK) is a tool for designated users to generate circuit layouts based on **WUYUE SP90A** design rules and technology settings.
 
-``Wuyue_SP90A_V0p9p1_Latitudeda`` package includes five subfolders: ``components``, ``example``, ``schematic``, ``symbols``, and ``technology``.
+``Wuyue_SP90A_V2p0_PDK_Latitudeda`` package includes five subfolders: ``components``, ``example``, ``schematic``, ``symbols``, and ``technology``.
 
 * ``components``
 
@@ -13,7 +13,7 @@ Process Design Kit (PDK) is a tool for designated users to generate circuit layo
 
 * ``example``
 
-    * ``tech_test.py`` : Tests that waveguide types, metal wire types, auto routing, and auto link function works normally under the PDK setting. Please see ``gpdk > examples`` for more circuit examples.
+    * ``tech_test.py`` : Tests that waveguide types, metal wire types, auto routing, auto link and auto vias function work normally under the PDK setting. Please see ``gpdk > examples`` for more circuit examples.
 
 * ``schematic``
 
@@ -29,9 +29,9 @@ Process Design Kit (PDK) is a tool for designated users to generate circuit layo
 
     * See chapter ``Technology setting`` for more specific definition.
 
-* ``Wuyue_SP90A_V0p9p1_Latitudeda.lyp``
+* ``Wuyue_SP90B_V0p5_PDK_Latitudeda.lyp``
 
-    * This file allows layout tools e.g. Klayout to recognize the layer information when displaying gds file to the layout tool.
+    * This file allows layout tools e.g. KLayout to recognize the layer information when displaying gds file to the layout tool.
 
     .. image:: ../images/lyp.png
 

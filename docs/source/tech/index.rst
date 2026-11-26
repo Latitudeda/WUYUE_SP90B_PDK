@@ -20,6 +20,7 @@ The technology in **Wuyue SP90A PDK** holds a number of common configuration fil
    terminal
    vias
    wg
+   metal
 
 
 

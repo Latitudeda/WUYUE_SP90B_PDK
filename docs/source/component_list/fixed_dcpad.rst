@@ -1,9 +1,9 @@
 Pad
 #############################
 
-sp90a_dcpad_WB
+sp90a_dcpad_WB_v1p0
 **********************************************************
-.. image:: ../images/sp90a_dcpad_WB.png
+.. image:: ../images/sp90a_dcpad_WB_v1p0.png
 
 +-------------------+-----------------------------+------------------------+-------------+
 |     pins          | metal line type             | position               | degrees     |

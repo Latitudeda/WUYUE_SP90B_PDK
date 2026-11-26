@@ -6,8 +6,8 @@ project = 'WUYUE SP90A PDK documentation'
 copyright = '2025, Latitudeda.com'
 author = 'www.latitudeda.com'
 
-release = '0.9.1'
-version = '0.9.1'
+release = '2.0'
+version = '2.0'
 
 # -- General configuration
 

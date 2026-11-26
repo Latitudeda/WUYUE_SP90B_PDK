@@ -1,9 +1,9 @@
 MultiMode Interferometers (MMI)
 ##########################################################
 
-sp90a_mmi1x2snf_ote
+sp90a_mmi1x2snf_ote_v1p0
 **********************************************************
-.. image:: ../images/sp90a_mmi1x2snf_ote.png
+.. image:: ../images/sp90a_mmi1x2snf_ote_v1p0.png
 
 +-------------------+-----------------------------+------------------------+-------------+
 |     ports         | waveguide type              | position               | degrees     |
@@ -15,9 +15,9 @@ sp90a_mmi1x2snf_ote
 | out1              | TECH.WG.SNF.O.WIRE          | (34.7, -0.99)          | 0           |
 +-------------------+-----------------------------+------------------------+-------------+
 
-sp90a_mmi1x2wgf_ote
+sp90a_mmi1x2wgf_ote_v1p0
 **********************************************************
-.. image:: ../images/sp90a_mmi1x2wgf_ote.png
+.. image:: ../images/sp90a_mmi1x2wgf_ote_v1p0.png
 
 +-------------------+-----------------------------+------------------------+-------------+
 |     ports         | waveguide type              | position               | degrees     |
@@ -29,9 +29,9 @@ sp90a_mmi1x2wgf_ote
 | out1              | TECH.WG.WGF.O.WIRE          | (50.8, -0.95)          | 0           |
 +-------------------+-----------------------------+------------------------+-------------+
 
-sp90a_mmi1x2wgm_ote
+sp90a_mmi1x2wgm_ote_v1p0
 **********************************************************
-.. image:: ../images/sp90a_mmi1x2wgm_ote.png
+.. image:: ../images/sp90a_mmi1x2wgm_ote_v1p0.png
 
 +-------------------+-----------------------------+------------------------+-------------+
 |     ports         | waveguide type              | position               | degrees     |
@@ -43,9 +43,9 @@ sp90a_mmi1x2wgm_ote
 | out1              | TECH.WG.WGM.O.WIRE          | (80.2, -1.525)         | 0           |
 +-------------------+-----------------------------+------------------------+-------------+
 
-sp90a_mmi2x2snf_ote
+sp90a_mmi2x2snf_ote_v1p0
 **********************************************************
-.. image:: ../images/sp90a_mmi2x2snf_ote.png
+.. image:: ../images/sp90a_mmi2x2snf_ote_v1p0.png
 
 +-------------------+-----------------------------+------------------------+-------------+
 |     ports         | waveguide type              | position               | degrees     |
@@ -59,9 +59,9 @@ sp90a_mmi2x2snf_ote
 | out1              | TECH.WG.SNF.O.WIRE          | (136.6, -1.55)         | 0           |
 +-------------------+-----------------------------+------------------------+-------------+
 
-sp90a_mmi2x2wgf_ote
+sp90a_mmi2x2wgf_ote_v1p0
 **********************************************************
-.. image:: ../images/sp90a_mmi2x2wgf_ote.png
+.. image:: ../images/sp90a_mmi2x2wgf_ote_v1p0.png
 
 +-------------------+-----------------------------+------------------------+-------------+
 |     ports         | waveguide type              | position               | degrees     |
@@ -75,9 +75,9 @@ sp90a_mmi2x2wgf_ote
 | out1              | TECH.WG.WGF.O.WIRE          | (69, -0.82)            | 0           |
 +-------------------+-----------------------------+------------------------+-------------+
 
-sp90a_mmi2x2wgm_ote
+sp90a_mmi2x2wgm_ote_v1p0
 **********************************************************
-.. image:: ../images/sp90a_mmi2x2wgm_ote.png
+.. image:: ../images/sp90a_mmi2x2wgm_ote_v1p0.png
 
 +-------------------+-----------------------------+------------------------+-------------+
 |     ports         | waveguide type              | position               | degrees     |

@@ -1,9 +1,9 @@
 Crossing
 #############################
 
-sp90a_crosssnf_o
+sp90a_crosssnf_o_v1p0
 **********************************************************
-.. image:: ../images/sp90a_crosssnf_o.png
+.. image:: ../images/sp90a_crosssnf_o_v1p0.png
 
 +-------------------+-----------------------------+------------------------+-------------+
 |     ports         | waveguide type              | position               | degrees     |
@@ -17,9 +17,9 @@ sp90a_crosssnf_o
 | out1              | TECH.WG.SNF.O.WIRE          | (0.0, 32.094)          | 90          |
 +-------------------+-----------------------------+------------------------+-------------+
 
-sp90a_crosswgf_o
+sp90a_crosswgf_o_v1p0
 **********************************************************
-.. image:: ../images/sp90a_crosswgf_o.png
+.. image:: ../images/sp90a_crosswgf_o_v1p0.png
 
 +-------------------+-----------------------------+------------------------+-------------+
 |     ports         | waveguide type              | position               | degrees     |

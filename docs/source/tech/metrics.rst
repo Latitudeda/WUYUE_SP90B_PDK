@@ -1,3 +1,3 @@
 metrics.py
 ==============
-To define the metrics used in **Wuyue SP90A PDK**.
+Define the metrics used in **Wuyue SP90A PDK**.
