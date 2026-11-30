@@ -1,20 +1,20 @@
 AdvancedSDL
 =======================================
 
-Import Wuyue SP90A PDK into AdvancedSDL
+Import Wuyue SP90B PDK into AdvancedSDL
 *******************************************
 
 Click ``PDK`` on the top toolbar of **AdvancedSDL** and select ``Open PDK Symbol Design``.
 
 .. image:: ../images/ASDL_1.png
 
-Locate and select the ``Wuyue SP90A`` PDK folder.
+Locate and select the ``Wuyue SP90B`` PDK folder.
 
 .. image:: ../images/ASDL_2.png
    :width: 60%
    :align: center
 
-After the import is complete, you will see the ``Wuyue SP90A`` PDK component library on the left.
+After the import is complete, you will see the ``Wuyue SP90B`` PDK component library on the left.
 
 .. image:: ../images/ASDL_3.png
    :width: 50%
@@ -24,11 +24,11 @@ Click the icon right below ``File``, or click ``File`` and then click ``New Proj
 
 .. image:: ../images/ASDL_4.png
 
-Enter the project name and path, select ``Wuyue SP90A`` PDK in the PDK column, and click ``OK``.
+Enter the project name and path, select ``Wuyue SP90B`` PDK in the PDK column, and click ``OK``.
 
 .. image:: ../images/ASDL_5.png
 
-Wait for the contents of ``Import Wuyue_SP90A_V2p0_PDK_Latitudeda PDK symbols succeeded`` to appear in the output. The project automatically creates a new circuit ``Untitled_1``, and the ``Wuyue SP90A`` PDK component library is at the bottom left.
+Wait for the contents of ``Import Wuyue_SP90B_V0p5_PDK_Latitudeda PDK symbols succeeded`` to appear in the output. The project automatically creates a new circuit ``Untitled_1``, and the ``Wuyue SP90B`` PDK component library is at the bottom left.
 
 .. image:: ../images/ASDL_6.png
 

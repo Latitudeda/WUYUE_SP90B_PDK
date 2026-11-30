@@ -1,4 +1,4 @@
-snf_bends.py
+snf2_bends.py
 ======================
 
-Define the bend settings for waveguides(`SNF.O.WIRE , SNF.O.MM`).
+Define the bend settings for waveguides(`SNF2.C.WIRE , SNF2.O.WIRE`).

@@ -29,7 +29,7 @@ This section summarizes common issues and adjustment suggestions regarding proje
     # Old syntax ( PhotoCAD V1.7.5 )
     fp.export_gds(library, file=gds_file, auto_flatten=False)
     # New syntax ( PhotoCAD V1.7.6 )
-    fp.export_gds(library, file=gds_file, auto_flatten={pdk.sp90a_crosssnf_o: False,pdk.sp90a_ioec9n_o: False})
+    fp.export_gds(library, file=gds_file, auto_flatten={pdk.sp90b_crosssnf_o: False,pdk.sp90b_ioec9n_o: False})
 
 *  It is recommended to consult the latest Latitudeda PDK developer manual for more practical examples and detailed instructions.
 

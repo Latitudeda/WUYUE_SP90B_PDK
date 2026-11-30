@@ -1,7 +1,7 @@
 PhotoCAD
 =======================================
 
-This section demonstrates how to import the **Wuyue SP90A PDK** into **PhotoCAD**. It is divided into two steps: creating a **PhotoCAD** workspace and importing the **Wuyue SP90A PDK**. If a **PhotoCAD** workspace has already been created, the user can skip to step 2: :ref:`import-pdk-step`.
+This section demonstrates how to import the **Wuyue SP90B PDK** into **PhotoCAD**. It is divided into two steps: creating a **PhotoCAD** workspace and importing the **Wuyue SP90B PDK**. If a **PhotoCAD** workspace has already been created, the user can skip to step 2: :ref:`import-pdk-step`.
 
 Create a PhotoCAD Workspace
 *******************************************
@@ -50,18 +50,18 @@ The workspace has been created successfully if you see a pop-up window like the 
 
 .. _import-pdk-step:
 
-Import Wuyue SP90A PDK into PhotoCAD
+Import Wuyue SP90B PDK into PhotoCAD
 *******************************************
 
-First, make sure that the **Wuyue SP90A PDK** version matches the version of **PhotoCAD**. The version of **PhotoCAD** can be obtained in ``Run`` by running scripts in **PhotoCAD**.
+First, make sure that the **Wuyue SP90B PDK** version matches the version of **PhotoCAD**. The version of **PhotoCAD** can be obtained in ``Run`` by running scripts in **PhotoCAD**.
 
-Extract the ``Wuyue_SP90A_PDK2.0_Layout_Latitudeda`` zip archive and copy the pdk folder to the workspace folder. As shown in the figure below, the ``Wuyue_SP90A_V2p0_PDK_Latitudeda`` folder is in the demo folder and parallel to .vene_demo.
+Extract the ``Wuyue_SP90B_PDK0.5_Layout_Latitudeda.zip`` archive and copy the pdk folder to the workspace folder. As shown in the figure below, the ``Wuyue_SP90B_V0p5_PDK_Latitudeda`` folder is in the ``demo05`` workspace, alongside ``.venv_demo05``.
 
 .. image:: ../images/PhotoCAD_6.png
 
-It's important to note that the PDK folder structure is the same as in the figure. Subfolders such as ``components`` and ``examples`` should be seen when expanding the ``Wuyue_SP90A_V2p0_PDK_Latitudeda`` folder. Otherwise, the import path will be wrong when you run the code.
+It's important to note that the PDK folder structure is the same as in the figure. Subfolders such as ``components`` and ``examples`` should be seen when expanding the ``Wuyue_SP90B_V0p5_PDK_Latitudeda`` folder. Otherwise, the import path will be wrong when you run the code.
 
-Open and run ``Wuyue_SP90A_V2p0_PDK_Latitudeda/examples/tech_test.py``. PDK will be imported successfully if there are no errors and ``tech_test.gds`` will be exported.
+Open and run ``Wuyue_SP90B_V0p5_PDK_Latitudeda/examples/tech_test.py``. PDK will be imported successfully if there are no errors and ``examples/local/tech_test.gds`` will be exported.
 
 .. image:: ../images/PhotoCAD_7.png
 

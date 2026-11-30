@@ -1,7 +1,7 @@
 Technology setting
 ========================
 
-The technology in **Wuyue SP90A PDK** holds a number of common configuration files dealing with process and layout display, such as:
+The technology in **Wuyue SP90B PDK** holds a number of common configuration files dealing with process and layout display, such as:
 
 
 

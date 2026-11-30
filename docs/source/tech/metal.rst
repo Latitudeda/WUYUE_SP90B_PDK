@@ -9,11 +9,11 @@ The metal line settings are defined in the metal folder.
    metal_init
    metal_common
    metal_type
-   metal_M1
-   metal_M2
-   metal_M3
-   metal_TM
-   metal_TM2
+   metal_m1
+   metal_m2
+   metal_m3
+   metal_tm
+   metal_tm2
 
 
 

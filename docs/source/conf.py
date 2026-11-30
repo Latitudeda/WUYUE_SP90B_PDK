@@ -2,12 +2,12 @@
 
 # -- Project information
 
-project = 'WUYUE SP90A PDK documentation'
+project = 'WUYUE SP90B PDK documentation'
 copyright = '2025, Latitudeda.com'
 author = 'www.latitudeda.com'
 
-release = '2.0'
-version = '2.0'
+release = '0.5'
+version = '0.5'
 
 # -- General configuration
 
