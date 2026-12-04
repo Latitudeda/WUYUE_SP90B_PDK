@@ -1,38 +1,30 @@
 Frequently Asked Questions (FAQ)
 ========================================
 
-This section summarizes common issues and adjustment suggestions regarding project management, PDK import, and code compatibility between **PhotoCAD V1.7.5** and **PhotoCAD V1.7.6**.
+Fixed BlackBox Cells in the SP90B PDK
+-------------------------------------
 
-* **Project Creation and PDK Import**
+The FAB requires fixed BlackBox cells to retain their assigned GDS cell names. Mirroring, rotating, or translating an instance can place its geometry off the GDS grid. Automatic flattening can then create placement-specific cells with suffixes such as ``_x1`` and ``_x2``.
 
-    * After upgrading to **PhotoCAD V1.7.6**, it is recommended to create a new project and import the previous PDK package for migration. This approach helps ensure better functional compatibility and file integrity.
+The SP90B PDK sets ``black_box=True`` on its fixed BlackBox ``JsonCell`` classes. PhotoCAD automatically treats these classes as allowlisted for ``auto_flatten`` and skips automatic flattening for them. This preserves their assigned names during regular GDS export without manual allowlist entries.
 
+.. code-block:: python
 
-* **Code Variable Naming Optimization**
+    fp.export_gds(library, file=gds_file)
 
-    * PhotoCAD V1.7.6 introduces standardized variable naming for ``LayerStyle`` definitions in the ``display.py`` file under the ``technology`` folder. The previously used ``pattern`` variable must now be updated to ``stipple`` to match the new syntax. This adjustment helps developers avoid errors and compatibility issues after upgrading.
+.. note::
 
-::
+    When placing FAB fixed BlackBox cells, keep translations, rotations, and mirrors aligned to the GDS grid wherever possible. Rounding off-grid placements can cause a mismatch where the routed geometry meets a BlackBox port.
 
-    # Old syntax ( PhotoCAD V1.7.5 )
-    LayerStyle(fill=LayerFill(color=NamedColor.PINK, pattern=FillStipple.BACK_DIAGONAL))
-    # New syntax ( PhotoCAD V1.7.6 )
-    LayerStyle(fill=LayerFill(color=NamedColor.PINK, stipple=FillStipple.BACK_DIAGONAL))
+GDS Export with the ``auto_flatten`` Allowlist
+----------------------------------------------
 
-* **Enhanced Flexibility in GDS Export Parameters**
+For other devices, pass an ``auto_flatten`` dictionary to ``fp.export_gds``. Map each device class you want to exempt from automatic flattening to ``False``. The following example uses ``CustomDevice`` as the device class.
 
-    * In **PhotoCAD V1.7.5**, setting the ``auto_flatten=False`` parameter in the ``fp.export_gds`` function globally prevents changes in the original PDK device coordinates caused by device rotation. However, this method applies to all devices simultaneously and does not support flexible adjustment for individual devices, which may not satisfy certain specific layout requirements.
-    * In **PhotoCAD V1.7.6**, the ``auto_flatten`` parameter in ``fp.export_gds`` can be configured individually for each device, allowing for flexible control of layout flattening for different devices as required. This approach provides better support for complex projects and customized device layout requirements. (Note: Device names should not be enclosed in parentheses)
+.. code-block:: python
 
-::
-
-    # Old syntax ( PhotoCAD V1.7.5 )
-    fp.export_gds(library, file=gds_file, auto_flatten=False)
-    # New syntax ( PhotoCAD V1.7.6 )
-    fp.export_gds(library, file=gds_file, auto_flatten={pdk.sp90b_crosssnf_o: False,pdk.sp90b_ioec9n_o: False})
-
-*  It is recommended to consult the latest Latitudeda PDK developer manual for more practical examples and detailed instructions.
-
-
-
-
+    fp.export_gds(
+        library,
+        file=gds_file,
+        auto_flatten={CustomDevice: False},
+    )

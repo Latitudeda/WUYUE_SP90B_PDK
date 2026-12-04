@@ -17,6 +17,7 @@ Component library
    bb_transition
    fixed_dcpad
    bb_esd
+   block
 
 
 
