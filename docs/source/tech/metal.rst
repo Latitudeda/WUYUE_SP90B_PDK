@@ -12,7 +12,6 @@ The metal line settings are defined in the metal folder.
    metal_m1
    metal_m2
    metal_m3
-   metal_tm
    metal_tm2
 
 
