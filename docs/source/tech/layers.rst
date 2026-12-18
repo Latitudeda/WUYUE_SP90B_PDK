@@ -64,7 +64,7 @@ The PDK generates layer definitions from ``layers.csv`` in FAB layer order. The 
         TM2_PINREC = Layer(PROCESS.TM2, PURPOSE.PINREC, '20K Top metal pin recognition')
         PA_DRW = Layer(PROCESS.PA, PURPOSE.DRW, 'Metal pad open for testing and packaging')
         DO1_DRW = Layer(PROCESS.DO1, PURPOSE.DRW, 'SiN open for optical coupling')
-        DT_DRW = Layer(PROCESS.DT, PURPOSE.DRW, 'Deep Si Trench for edge coupler')
+        DT_DRW = Layer(PROCESS.DT, PURPOSE.DRW, 'Deep OX Trench for edge coupler')
         LOGO_DRW = Layer(PROCESS.LOGO, PURPOSE.DRW, 'Logo, all logos print on wafer must only use this layer')
         METAL_DUMB = Layer(PROCESS.METAL, PURPOSE.DUMB, 'Metal dummy block')
         ALL_DUMB = Layer(PROCESS.ALL, PURPOSE.DUMB, 'all layer dummy block')
